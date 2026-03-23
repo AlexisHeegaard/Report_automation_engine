@@ -1,0 +1,8 @@
+#ignore the generated reports
+#avoid to reach file size limit on github
+outputs/Automated_Client_Reports/
+
+# Ignore Python cache and system files
+__pycache__/
+.DS_Store
+.venv/
